@@ -1,0 +1,1 @@
+Mind that our decentralized application is in Alpha state and might have bugs. ETHLend does not take any responsibility of loss of funds and any kind of damage, direct or indirect damages or loss. Some technical skills are required to use our application.
