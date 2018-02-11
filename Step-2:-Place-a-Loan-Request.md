@@ -19,7 +19,7 @@ Token amount = Select the amount of tokens you want to pledge as a collateral (t
 Installment count = Select the frequency of installments (for example: 2 counts means you pay the loan back in 2 parts)
 Installment periods = select the days you want to have between payments (for example: 7 days means that you pay and installment every seventh day)
 Amount = Select the amount you want to borrow (You can only borrow 67% of the token collateral value)
-Premium = Propose the percentage (%) you want to pay as an interest (Mind that the more you offer the more likely the loan will get funded)
+Premium = Propose the percentage (%) you want to pay as an interest (Mind that the more you offer the more likely the loan will get funded) for **the whole loan period**.
 
 After the data is set, press Set Data and confirm with MetaMask (You can adjust the Gas Price - Gwei for your needs).
 
