@@ -6,4 +6,4 @@ This rate needs to be pulled from the dapp by pressing the "Update USD rate" on 
 
 The rate expires after one hour. Therefore, when you repay a loan you need to pull the rate once more.
 
-Oraclize charges 0.05 ETH per request.
+Charge rate of USD ETH rate is around 0.0049 ETH per request at the moment.
