@@ -2,9 +2,7 @@
 
 ## Borrower
 
-Currently, ETHLend charges 0.01 ETH fee for the borrower upon placing a loan request.
-
-To lower the threshold of borrowing, we are thinking of removing this particular fee soon.
+Currently, ETHLend does not charge the borrower upon placing a loan request.
 
 ## Lender
 
