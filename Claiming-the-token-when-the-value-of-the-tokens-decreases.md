@@ -1,0 +1,3 @@
+Mind that if the price of the collateral drops 100% or less of the collateral value, the lender has the option to claim the tokens (collateral calling). If your token is highly volatile and the loan period is long, you could mitigate the risk by asking less than 67% of the collateral value, for example asking 40-60% of the collateral value.
+
+To be able to call a collateral, there will be a button "Check Token Price" which upon pressing will check the token value. If the value is 100% or less of the loan amount, you can press claim tokens. Confirm with MetaMask.
