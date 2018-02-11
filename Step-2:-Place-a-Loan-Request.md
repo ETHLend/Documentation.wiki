@@ -25,9 +25,11 @@ After the data is set, press Set Data and confirm with MetaMask (You can adjust 
 
 5. Send tokens to the loan agreement. As per instructions on the loan page, send the amount of tokens you specified to the loan agreement from any wallet you have these tokens. After sending and when the transaction is mined, refresh the page. The loan should be in "Waiting for Lender" stage.
 
-Failure to comply with an instalment on time, the borrower must repay an additional 1% of the loan amount as a penalty to the lender.
+Failure to comply with an instalment on time, the borrower must repay an additional 5% of the installment amount as a penalty to the lender.
 
 Failure to pay the loan, the lender can claim the collateral tokens to receive the tokens to sell them in the exchange. See wiki page: Claiming tokens upon Default.
+
+Moreover, mind that if the price of the collateral drops 33% of the collateral value, the lender has the option to claim the tokens (collateral calling). If your token is highly volatile and the loan period is long, you could mitigate the risk by asking less than 67% of the collateral value, for example asking 40-60% of the collateral value.
 
 Congratulations! Your loan is currently waiting to be funded :)
 
