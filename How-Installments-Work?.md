@@ -12,6 +12,4 @@ Installment period means the period until the next installment. In the current e
 
 # What happens if your do not pay on time?
 
-If the borrower misses an installment, additional 1% of the loan amount is added as a penalty fee. However, the lender can claim tokens only when the whole loan period is over and the whole loan amount + premium (interest) is not paid.
-
-Mind that we are adding soon collateral calling which means that the tokens can be claimed by the borrower if the token value decreases to the point that the loan amount is 100% or more of the collateral value. Maximum amount that the borrower can borrow is 67% of the collateral value.
+If the borrower misses an installment, additional 5% of the installment amount is added as a penalty fee. However, the lender can claim tokens only when the whole loan period is over and the whole loan amount + premium (interest) is not paid or lender can claim tokens when the collateral value drops to 100% or less compared to the loan amount.
