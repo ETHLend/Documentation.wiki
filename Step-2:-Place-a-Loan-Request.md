@@ -29,6 +29,6 @@ Failure to comply with an instalment on time, the borrower must repay an additio
 
 Failure to pay the loan, the lender can claim the collateral tokens to receive the tokens to sell them in the exchange. See wiki page: Claiming tokens upon Default.
 
-**Mind that if the price of the collateral drops 100% or less of the loan amount, the lender has the option to claim the tokens (collateral calling). If your token is highly volatile and the loan period is long, you could mitigate the risk by asking less than 67% of the collateral value, for example asking 40-60% of the collateral value.**
+**Mind that if the value of the collateral drops 100% or less of the original loan amount (upon you set on set data), the lender has the option to claim the tokens (collateral calling). If your token is highly volatile and the loan period is long, you could mitigate the risk by asking less than 67% of the collateral value, for example asking 40-60% of the collateral value.**
 
 Congratulations! Your loan is currently waiting to be funded :)
