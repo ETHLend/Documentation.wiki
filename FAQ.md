@@ -55,7 +55,7 @@ The borrower can set a sufficient amount of token to cover the volatility on a c
 
 ## What if the collateral value goes down?
 
-Even though that haircut is set, a collateral might decrease in value. For these situations ETHLend shall have collateral calling and collateral filling. Collateral call means that in case the collateral drops to a certain threshold such as 100% of the loan amount, the lender can call the collateral. Therefore, the lender can claim the collateral and sell it. Setting the Calling to 100%, the loan transaction might become risk free. Before the collateral call, the borrower has an opportunity to fulfil the collateral. By adding more tokens as a collateral, the borrower prevents the lender from calling the collateral.
+Even though that haircut is set, a collateral might decrease in value. For these situations ETHLend shall have collateral calling and collateral filling. Collateral call means that in case the collateral drops to a certain threshold such as 100% of the loan amount, the lender can call the collateral. Therefore, the lender can claim the collateral and sell it. Setting the Calling to 100%, the loan transaction might become risk free. Before the collateral call, the borrower has an opportunity to fulfil the collateral. By adding more tokens as a collateral, the borrower prevents the lender from calling the collateral. This collateral refilling function will be available latest on Q2 2018, on 0.3 Alpha release.
 
 Ideally, once the borrower has gained more reputation hair cut could be as low as 50%, meaning only 50% of collateral is needed and collateral call might be on 25%, if at all.
 
