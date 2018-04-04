@@ -6,4 +6,4 @@ You can repay the loan installment (or all installmets) by pressing "Pay Install
 
 ! Make sure you are using the same address from MetaMask on which you created the loan to be able to access the "Pay Installment" button
 
-Mind that on the version 0.2.1 (Omura), repayment of an instalment does not affect the collateral loan-to-value ratio, which means that it does not reduce the risk of collateral call. On 0.3 Release, repayment of instalment reduces the loan-to-value ratio, which means that you are less likely to be collateral called when you repay an instalment.
+**Mind that on the version 0.2.1 (Omura), repayment of an instalment does not affect the collateral loan-to-value ratio, which means that it does not reduce the risk of collateral call. On 0.3 Release, repayment of instalment reduces the loan-to-value ratio, which means that you are less likely to be collateral called when you repay an instalment.**
