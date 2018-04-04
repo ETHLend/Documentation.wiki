@@ -105,10 +105,6 @@ LEND is designed to create user adoption and more value for the product by rewar
 
 ## How LEND is used in ETHLend?
 
-### On Entry to ETHLend
+LEND is designed to create user adoption and more value for the product by rewarding active lenders and borrowers and enabling ZERO lending fee when LEND is used as medium of exchange and 50% fee reduction when LEND is used as collateral.  Also, LEND will grant access to Preview Features, Featured Loans, Protocol Voting Portal, Boosting Borrowing Power and more.
 
-Discount: LEND enables 25% discount the deployment fees for a loan request and for funding a loan request on decentralized lending application.
-
-### On Use of ETHLend
-
-Airdrops and Rewards: ETHLend uses flat 20% of the collected platform fees (upon loan request and funding a loan) to purchase back LEND from the market. This purchased LEND shall be distributed to the active lenders and borrowers (monthly or quarterly) based on activity. The airdropped LEND cannot be transferred, and the airdropped LEND is used either by the borrower as an additional collateral (when defaulted, the LEND is transferred to the lender) or by the lender for paying fees or featured listings. The airdropped LEND will reduce lenders’ risk in case of default and reduces the amount of collateral the borrower needs to set. The aim is to accelerate user adoption and strengthen the product by lowering the threshold of collateral and risk of funding. The airdropped LEND must be used within 24 months or it will be redistributed to other active users.
+This new structure accelerates user adoption and since LEND entitles zero lending fee and fee reductions the lenders and borrowers would prefer to purchase LEND from the market before going to ETHLend. When more users are using the application, there are more lenders and borrowers that would purchase the token from the market. Moreover, ETHLend uses 20% of the application fees to purchase LEND back and to reward active borrowers and lenders with airdrops, therefore increasing the demand for LEND. This unique way is the only way to direct the the value to the product, thus to the project and hence to the token value (and token holders).
