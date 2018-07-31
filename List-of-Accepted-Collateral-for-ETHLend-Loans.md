@@ -145,6 +145,9 @@ If you have either received tokens after a loan completion or default, you will 
 |![PAYX](https://etherscan.io/token/images/paypex_28.png) | [Paypex](https://paypex.org/) | [PAYX](https://etherscan.io/token/0x62a56a4a2ef4d355d34d10fbf837e747504d38d4) | Paypex іѕ a рlаtfоrm that еmроwеrѕ & еnhаnсеѕ thе рауmеnt ѕуѕtеmѕ based оn Ethеrеum blосkсhаіn tесhnоlоgу аnd ѕmаrt contract. 
 |![NCASH](https://etherscan.io/token/images/nucleus-vision_28.png) | [Nucleus Vision](https://nucleus.vision/) | [NCASH](https://etherscan.io/token/0x809826cceab68c387726af962713b64cb5cb3cca) | Nucleus Vision is an IoT & Blockchain based contactless identification system, using nCash cryptocurrency enabling transactions across retail ecosystem
 |![BFT](https://etherscan.io/token/images/bft_28.png) | [BnkToTheFuture](https://bf-token.bnktothefuture.com) | [BFT](https://etherscan.io/token/0x01ff50f8b7f74e4f00580d9596cd3d0d6d6e326f) | BnkToTheFuture is an online investment platform for qualifying investors
-|![NEXO](https://etherscan.io/token/images/nexo_28.png) | [Nexo](https://nexo.io/) | [NEXO](https://etherscan.io/token/0xb62132e35a6c13ee1ee0f84dc5d40bad8d815206) | BnkToTheFuture is an online investment platform for qualifying investors
+|![NEXO](https://etherscan.io/token/images/nexo_28.png) | [Nexo](https://nexo.io/) | [NEXO](https://etherscan.io/token/0xb62132e35a6c13ee1ee0f84dc5d40bad8d815206) | Crypto-backed Loans
+|![BTO](https://etherscan.io/token/images/bottos2_28.png) | [Bottos](https://www.bottos.org/) | [BTO](https://etherscan.io/token/0x36905fc93280f52362a1cbab151f25dc46742fb5) | Bottos is a platform for the value exchange of AI and affiliated industries based on data feeding
+|![DDD](https://s2.coinmarketcap.com/static/img/coins/32x32/2428.png) | [Scry.Info](https://home.scry.info/) | [DDD](https://etherscan.io/token/0x9F5F3CFD7a32700C93F971637407ff17b91c7342) | SCRY.INFO is a blockchain-based quantifiable data exchange platform for real data storage, validation, sharing, analysis and trading
+
 
 
