@@ -142,8 +142,9 @@ If you have either received tokens after a loan completion or default, you will 
 |![CMT](https://etherscan.io/token/images/cybermiles_28.png) | [CyberMiles](https://www.cybermiles.io/) | [CMT](https://etherscan.io/token/0xf85feea2fdd81d51177f6b8f35f0e6734ce45f5f) | CyberMiles has built customized smart contract templates for e-commerce companies to deploy their business on the Blockchain with ease. 
 |![HOT](https://etherscan.io/token/images/holo_28.png) | [Holo](https://holochain.org/) | [HOT](https://etherscan.io/token/0x6c6ee5e31d828de241282b9606c8e98ea48526e2) | Holochain enables a distributed web with user autonomy built directly into its architecture and protocols.
 |![SOC](https://etherscan.io/token/images/allsportschain_28.png) | [All Sports](https://www.allsportschain.com/) | [SOC](https://etherscan.io/token/0x2d0e95bd4795d7ace0da3c0ff7b706a5970eb9d3) | Decentralized, globalized, infiltrated into sports industry chain, shared by both parties and value co-created.
-
-
-
+|![PAYX](https://etherscan.io/token/images/paypex_28.png) | [Paypex](https://paypex.org/) | [PAYX](https://etherscan.io/token/0x62a56a4a2ef4d355d34d10fbf837e747504d38d4) | Paypex іѕ a рlаtfоrm that еmроwеrѕ & еnhаnсеѕ thе рауmеnt ѕуѕtеmѕ based оn Ethеrеum blосkсhаіn tесhnоlоgу аnd ѕmаrt contract. 
+|![NCASH](https://etherscan.io/token/images/nucleus-vision_28.png) | [Nucleus Vision](https://nucleus.vision/) | [NCASH](https://etherscan.io/token/0x809826cceab68c387726af962713b64cb5cb3cca) | Nucleus Vision is an IoT & Blockchain based contactless identification system, using nCash cryptocurrency enabling transactions across retail ecosystem
+|![BFT](https://etherscan.io/token/images/bft_28.png) | [BnkToTheFuture](https://bf-token.bnktothefuture.com) | [BFT](https://etherscan.io/token/0x01ff50f8b7f74e4f00580d9596cd3d0d6d6e326f) | BnkToTheFuture is an online investment platform for qualifying investors
+|![NEXO](https://etherscan.io/token/images/nexo_28.png) | [Nexo](https://nexo.io/) | [NEXO](https://etherscan.io/token/0xb62132e35a6c13ee1ee0f84dc5d40bad8d815206) | BnkToTheFuture is an online investment platform for qualifying investors
 
 
