@@ -136,3 +136,14 @@ If you have either received tokens after a loan completion or default, you will 
 |![LOOM](https://etherscan.io/token/images/loom_28.png) | [Loom Network](https://loomx.io/) | [LOOM](https://etherscan.io/token/0xa4e8c3ec456107ea67d3075bf9e3df3a75823db0) | Loom Network is a Layer 2 scaling solution for Ethereum. It is a network of DPoS sidechains, which allows for highly-scalable games and user-facing DApps while still being backed by the security of Ethereum.
 |![CTXC](https://etherscan.io/token/images/cortex_28.png) | [Cortex](http://www.cortexlabs.ai/) | [CTXC](https://etherscan.io/token/0xea11755ae41d889ceec39a63e6ff75a02bc1c00d) | Cortex allows users to write machine-learning programs on the blockchain and submit interactions that are dependent upon other contracts.
 |![POLY](https://etherscan.io/token/images/polymath_28.png) | [Polymath](https://polymath.network/) | [POLY](https://etherscan.io/token/0x9992ec3cf6a55b00978cddf2b27bc6882d88d1ec) | Polymath’s ST20 token standard simplifies the process of creating and investing in security tokens. 
+|![FSN](https://etherscan.io/token/images/fusion_28.png) | [Fusion](https://www.fusion.org/) | [FSN](https://etherscan.io/token/0xd0352a019e9ab9d757776f532377aaebd36fd541) | FUSION is an inclusive public blockchain that provides the infrastructure and architecture for fully fledged financial functions on the blockchain.
+|![MITH](https://etherscan.io/token/images/mith_28.png) | [Mithril](https://mith.io/) | [MITH](https://etherscan.io/token/0x3893b9422cd5d70a81edeffe3d5a1c6a978310bb) | Mithril is a decentralized social media platform that rewards all content creators.
+|![CENNZ](https://etherscan.io/token/images/centrality_28.png) | [Centrality](https://www.centrality.ai/) | [CENNZ](https://etherscan.io/token/0x1122b6a0e00dce0563082b6e2953f3a943855c1f) | CENNZ is a utility token that is used to connect our marketplace applications, users and provide access to Centrality software. 
+|![CMT](https://etherscan.io/token/images/cybermiles_28.png) | [CyberMiles](https://www.cybermiles.io/) | [CMT](https://etherscan.io/token/0xf85feea2fdd81d51177f6b8f35f0e6734ce45f5f) | CyberMiles has built customized smart contract templates for e-commerce companies to deploy their business on the Blockchain with ease. 
+|![HOT](https://etherscan.io/token/images/holo_28.png) | [Holo](https://holochain.org/) | [HOT](https://etherscan.io/token/0x6c6ee5e31d828de241282b9606c8e98ea48526e2) | Holochain enables a distributed web with user autonomy built directly into its architecture and protocols.
+|![SOC](https://etherscan.io/token/images/allsportschain_28.png) | [All Sports](https://www.allsportschain.com/) | [SOC](https://etherscan.io/token/0x2d0e95bd4795d7ace0da3c0ff7b706a5970eb9d3) | Decentralized, globalized, infiltrated into sports industry chain, shared by both parties and value co-created.
+
+
+
+
+
