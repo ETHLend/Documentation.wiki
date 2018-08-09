@@ -144,6 +144,7 @@ If you have either received tokens after a loan completion or default, you will 
 |![NEXO](https://etherscan.io/token/images/nexo_28.png) | [Nexo](https://nexo.io/) | [NEXO](https://etherscan.io/token/0xb62132e35a6c13ee1ee0f84dc5d40bad8d815206) | Crypto-backed Loans
 |![BTO](https://etherscan.io/token/images/bottos2_28.png) | [Bottos](https://www.bottos.org/) | [BTO](https://etherscan.io/token/0x36905fc93280f52362a1cbab151f25dc46742fb5) | Bottos is a platform for the value exchange of AI and affiliated industries based on data feeding
 |![DDD](https://s2.coinmarketcap.com/static/img/coins/32x32/2428.png) | [Scry.Info](https://home.scry.info/) | [DDD](https://etherscan.io/token/0x9F5F3CFD7a32700C93F971637407ff17b91c7342) | SCRY.INFO is a blockchain-based quantifiable data exchange platform for real data storage, validation, sharing, analysis and trading
-
-
+|![DROP](https://etherscan.io/token/images/dropil_28.png) | [Dropil](https://home.scry.info/) | [DROP](https://etherscan.io/token/0x4672bad527107471cb5067a887f4656d585a8a31) | Platform that provides with autonomous tools that simplify your cryptocurrency analysis, trading, and storage
+|![BIX](https://etherscan.io/token/images/bix_28.png) | [Bibox](https://home.scry.info/) | [BIX](https://etherscan.io/token/0xb3104b4b9da82025e8b9f8fb28b3553ce2f67069) | Bibox is an enhanced encrypted digital asset exchange
+|![IHT](https://etherscan.io/token/images/ihtrealestate_28.png) | [IHT Real Estate Protocol](https://home.scry.info/) | [IHT](https://etherscan.io/token/0xEda8B016efA8b1161208Cf041cD86972eeE0F31E) | IHT integrates global real estate markets with the blockchain mechanism
 
