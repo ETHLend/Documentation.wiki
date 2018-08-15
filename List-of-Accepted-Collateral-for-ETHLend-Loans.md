@@ -151,3 +151,18 @@ If you have either received tokens after a loan completion or default, you will 
 |![DEW](https://etherscan.io/token/images/dewone_28.png) | [DEW](https://www.dew.one/static/dew.html) | [DEW](https://etherscan.io/token/0x20e94867794dba030ee287f1406e100d03c84cd3) | DEW is a Decentralized Exchange and also a gateway to the global blockchain securities market, through an almighty account, you can trade Blockchain Assets, Stocks, Futures, Forex, ETF, Bet Contract etc.
 |![BLZ](https://etherscan.io/token/images/bluzelle28.png) | [Bluzelle](https://bluzelle.com/) | [BLZ](https://etherscan.io/token/0x5732046a883704404f284ce41ffadd5b007fd668) | A decentralized data ecosystem that allows individuals and businesses to have full data control and the ability to monetize that data
 |![TRAC](https://etherscan.io/token/images/origintrail_28.png) | [OriginTrail](https://origintrail.io/) | [TRAC](https://etherscan.io/token/0xaa7a9ca87d3694b5755f213b5d04094b8d0f0a6f) | OriginTrail protocol brings trusted data sharing to global supply chains by utilizing blockchain technology.
+|![DTR](https://etherscan.io/token/images/tokensnet_28.png) | [Dynamic Trading Rights](https://www.tokens.net/) | [DTR](https://etherscan.io/token/0xd234bf2410a0009df9c3c63b610c09738f18ccd7) | Next generation cryptocurrency trading platform
+|![CRPT](https://etherscan.io/token/images/crypterium_28_2.png) | [Crypterium](https://crypterium.com/) | [CRPT](https://etherscan.io/token/0x80a7e048f37a50500351c204cb407766fa3bae7f) | Crypterium App is making cryptocurrencies a part of your everyday life
+|![LYM](https://etherscan.io/token/images/lympo_28.png) | [Lympo](https://lympo.io/) | [LYM](https://etherscan.io/token/0x57ad67acf9bf015e4820fbd66ea1a21bed8852ec) | Monetizing sports and health data via blockchain
+|![AUTO](https://etherscan.io/token/images/cube_28.png) | [Cube](https://cubeint.io/) | [AUTO](https://etherscan.io/token/0x622dFfCc4e83C64ba959530A5a5580687a57581b) | Essential security platform for the auto industry
+|![RKT](https://etherscan.io/token/images/gbxrock_28.png) | [Rock](https://gbx.gi/) | [RKT](https://etherscan.io/token/0x106aa49295b525fcf959aa75ec3f7dcbf5352f1c) | The GBX intends to facilitate token sales similar to existing platforms but from a governed position
+
+
+
+
+
+
+
+
+
+
