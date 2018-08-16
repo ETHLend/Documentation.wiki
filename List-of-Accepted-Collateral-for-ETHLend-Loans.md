@@ -156,13 +156,12 @@ If you have either received tokens after a loan completion or default, you will 
 |![LYM](https://etherscan.io/token/images/lympo_28.png) | [Lympo](https://lympo.io/) | [LYM](https://etherscan.io/token/0x57ad67acf9bf015e4820fbd66ea1a21bed8852ec) | Monetizing sports and health data via blockchain
 |![AUTO](https://etherscan.io/token/images/cube_28.png) | [Cube](https://cubeint.io/) | [AUTO](https://etherscan.io/token/0x622dFfCc4e83C64ba959530A5a5580687a57581b) | Essential security platform for the auto industry
 |![RKT](https://etherscan.io/token/images/gbxrock_28.png) | [Rock](https://gbx.gi/) | [RKT](https://etherscan.io/token/0x106aa49295b525fcf959aa75ec3f7dcbf5352f1c) | The GBX intends to facilitate token sales similar to existing platforms but from a governed position
-
-
-
-
-
-
-
-
-
+|![BAX](https://etherscan.io/token/images/babb_28.png) | [BABB](https://getbabb.com/) | [BAX](https://etherscan.io/token/0x9a0242b7a33dacbe40edb927834f96eb39f8fbcb) | Building a decentralised platform leveraging blockchain and biometrics technology, aiming to provide peer-to-peer banking services to the global microeconomy.
+|![MDS](https://etherscan.io/token/images/medishares28.png) | [MediShares](http://www.medishares.org/) | [MDS](https://etherscan.io/token/0x66186008C1050627F979d464eABb258860563dbE) | Mutual Aid Marketplace On BlockChain
+|![DATX](https://etherscan.io/token/images/datx_28.png) | [DATx](https://www.datx.co) | [DATX](https://etherscan.io/token/0xabbbb6447b68ffd6141da77c18c7b5876ed6c5ab) | Digital advertising terminals powered by blockchain
+|![RNTB](https://etherscan.io/token/images/rntb_28.png) | [BitRent](https://bitrent.io/) | [RNTB](https://etherscan.io/token/0x1fe70be734e473e5721ea57c8b5b01e6caa52686) | Blockchain platform meant to attract commercial and residential property investments
+|![SPANK](https://etherscan.io/token/images/spankchain_28.png) | [SpankChain](https://spankchain.com/) | [SPANK](https://etherscan.io/token/0x42d6622dece394b54999fbd73d108123806f6a18) | A cryptoeconomic powered adult entertainment ecosystem built on the Ethereum network
+|![APPC](https://etherscan.io/token/images/appcoins_28.png) | [AppCoins](https://appcoins.io/) | [APPC](https://etherscan.io/token/0x1a7a8bd9106f2b8d977e08582dc7d24c723ab0db) | AppCoins is meant for use in the AppCoins blockchain platform to perform transactions in the app store ecosystem
+|![HAV](https://etherscan.io/token/images/havven_28.png) | [Havven](https://havven.io/) | [HAV](https://etherscan.io/token/0xc011a72400e58ecd99ee497cf89e3775d4bd732f) | Decentralised payment network and stablecoin
+|![UTK](https://etherscan.io/token/images/utrust_28.png) | [UTRUST](https://utrust.com/) | [UTK](https://etherscan.io/token/0x70a72833d6bf7f508c8224ce59ea1ef3d0ea3a38) | Cryptocurrency payment solution to offer instant transactions, buyer protection & crypto-to-cash settlements
 
