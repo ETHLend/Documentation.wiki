@@ -164,4 +164,4 @@ If you have either received tokens after a loan completion or default, you will 
 |![APPC](https://etherscan.io/token/images/appcoins_28.png) | [AppCoins](https://appcoins.io/) | [APPC](https://etherscan.io/token/0x1a7a8bd9106f2b8d977e08582dc7d24c723ab0db) | AppCoins is meant for use in the AppCoins blockchain platform to perform transactions in the app store ecosystem
 |![HAV](https://etherscan.io/token/images/havven_28.png) | [Havven](https://havven.io/) | [HAV](https://etherscan.io/token/0xc011a72400e58ecd99ee497cf89e3775d4bd732f) | Decentralised payment network and stablecoin
 |![UTK](https://etherscan.io/token/images/utrust_28.png) | [UTRUST](https://utrust.com/) | [UTK](https://etherscan.io/token/0x70a72833d6bf7f508c8224ce59ea1ef3d0ea3a38) | Cryptocurrency payment solution to offer instant transactions, buyer protection & crypto-to-cash settlements
-
+|![PST](https://etherscan.io/token/images/primas_28.png) | [Primas](https://primas.io/) | [PST](https://etherscan.io/token/0x5d4abc77b8405ad177d8ac6682d584ecbfd46cec) | Primas is an open ecosystem for the consumption, publication, and recommendation of content
