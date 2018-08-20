@@ -165,5 +165,5 @@ If you have either received tokens after a loan completion or default, you will 
 |![HAV](https://etherscan.io/token/images/havven_28.png) | [Havven](https://havven.io/) | [HAV](https://etherscan.io/token/0xc011a72400e58ecd99ee497cf89e3775d4bd732f) | Decentralised payment network and stablecoin
 |![UTK](https://etherscan.io/token/images/utrust_28.png) | [UTRUST](https://utrust.com/) | [UTK](https://etherscan.io/token/0x70a72833d6bf7f508c8224ce59ea1ef3d0ea3a38) | Cryptocurrency payment solution to offer instant transactions, buyer protection & crypto-to-cash settlements
 |![PST](https://etherscan.io/token/images/primas_28.png) | [Primas](https://primas.io/) | [PST](https://etherscan.io/token/0x5d4abc77b8405ad177d8ac6682d584ecbfd46cec) | Primas is an open ecosystem for the consumption, publication, and recommendation of content
-|![KCS](https://etherscan.io/token/images/kucoin_28.png) | [KuCoin Shares](https://www.kucoin.com) | [KCS](https://etherscan.io/token/0x039b5649a59967e3e936d7471f9c3700100ee1ab) | KCS holders get a specific discount on trading fees in Kucoin exchange
+|![KCS](https://etherscan.io/token/images/kucoin_28.png) | [KuCoin Shares](https://www.kucoin.com) | [KCS](https://etherscan.io/token/0x039b5649a59967e3e936d7471f9c3700100ee1ab) | KCS is the token from the Kucoin exchange where holders get a specific discount on trading fees 
 
