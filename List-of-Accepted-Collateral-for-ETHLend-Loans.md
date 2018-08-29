@@ -177,5 +177,8 @@ If you have either received tokens after a loan completion or default, you will 
 |![MOT](https://etherscan.io/token/images/olympuslab_28.png) | [Olympus Labs](https://olympuslabs.io/) | [MOT](https://etherscan.io/token/0x263c618480dbe35c300d8d5ecda19bbb986acaed) | Cryptocurrency financial product protocol powering fintech DApp ecosystem
 |![DXT](https://etherscan.io/token/images/datawallet_28.png) | [Datawallet](https://datawallet.com/) | [DXT](https://etherscan.io/token/0x8db54ca569d3019a2ba126d03c37c44b5ef81ef6) | Datawallet is a digital wallet for your online data
 |![TCT](https://s2.coinmarketcap.com/static/img/coins/32x32/2364.png) | [TokenClub](https://www.tokenclub.com/) | [TCT](https://etherscan.io/token/0x4824a7b64e3966b0133f4f4ffb1b9d6beb75fff7) | Decentralized cryptocurrency investment online community
-
-
+|![CDT](https://etherscan.io/token/images/blox_28_2.png) | [Blox](https://blox.io/) | [CDT](https://etherscan.io/token/0x177d39ac676ed1c67a2b268ad7f1e58826e5b0af) | Blox is a CDT powered next generation application for blockchain and cryptocurrency portfolio asset management
+|![PRE](https://etherscan.io/token/images/presearch_28.png) | [Presearch](https://www.presearch.io) | [PRE](https://etherscan.io/token/0x88a3e4f35d64aad41a6d4030ac9afe4356cb84fa) | Presearch is a decentralized search engine, powered by the community.
+|![TEN](https://etherscan.io/token/images/tokenomy_28.png) | [Tokenomy](https://www.tokenomy.com/) | [TEN](https://etherscan.io/token/0xdd16ec0f66e54d453e6756713e533355989040e4) | Token exchange and blockchain project launchpad
+|![TIO](https://etherscan.io/token/images/tradeio_28.png) | [Trade Token](https://trade.io/) | [TIO](https://etherscan.io/token/0x80bc5512561c7f85a3a9508c7df7901b370fa1df) | Crypto exchange that offers a suite of financial services centered around blockchain consulting and investments
+|![TIO](https://etherscan.io/token/images/tradeio_28.png) | [Trade Token](https://trade.io/) | [TIO](https://etherscan.io/token/0x80bc5512561c7f85a3a9508c7df7901b370fa1df) | Crypto exchange that offers a suite of financial services centered around blockchain consulting and investments
