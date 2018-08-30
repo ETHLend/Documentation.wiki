@@ -181,5 +181,4 @@ If you have either received tokens after a loan completion or default, you will 
 |![PRE](https://etherscan.io/token/images/presearch_28.png) | [Presearch](https://www.presearch.io) | [PRE](https://etherscan.io/token/0x88a3e4f35d64aad41a6d4030ac9afe4356cb84fa) | Presearch is a decentralized search engine, powered by the community.
 |![TEN](https://etherscan.io/token/images/tokenomy_28.png) | [Tokenomy](https://www.tokenomy.com/) | [TEN](https://etherscan.io/token/0xdd16ec0f66e54d453e6756713e533355989040e4) | Token exchange and blockchain project launchpad
 |![TIO](https://etherscan.io/token/images/tradeio_28.png) | [Trade Token](https://trade.io/) | [TIO](https://etherscan.io/token/0x80bc5512561c7f85a3a9508c7df7901b370fa1df) | Crypto exchange that offers a suite of financial services centered around blockchain consulting and investments
-|![UTNP](https://etherscan.io/token/images/unetwork_28.png) | [U Network](https://u.network/) | [UUU](https://etherscan.io/token/0x3543638ed4a9006e4840b105944271bcea15605d) | Decentralized protocol for publishing 
-and valuing online content
+|![UTNP](https://etherscan.io/token/images/unetwork_28.png) | [U Network](https://u.network/) | [UUU](https://etherscan.io/token/0x3543638ed4a9006e4840b105944271bcea15605d) | Decentralized protocol for publishing and valuing online content
